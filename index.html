@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typing Speed Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Typing Speed Test</h1>
+    <button id="infoBtn" title="How to use this app">?</button>
+  </header>
+
+
+
+  <main>
+
+    <div id="sentence"></div>
+    <textarea id="input" rows="3" placeholder="Start typing here to begin..." autofocus></textarea>
+
+    <div class="stats">
+      <div>Time: <b id="timeStat">0.0s</b></div>
+      <div>WPM: <b id="wpmStat">0</b></div>
+      <div>Accuracy: <b id="accStat">100%</b></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="restartBtn">New sentence</button>
+    </div>
+
+    <div id="result">
+      <div class="big" id="resultWpm">0 WPM</div>
+      <div id="resultDetail" class="result-detail"></div>
+    </div>
+
+  </main>
+
+
+
+
+
+  <div id="infoModal" class="modal hidden">
+
+    <div class="modal-content">
+
+      <button class="modal-close" id="closeInfo">&times;</button>
+      <h2>How this works</h2>
+      <ul>
+        <li>A sentence appears above the text box.</li>
+        <li>Click into the box and start typing it exactly as shown.</li>
+        <li>The timer starts on your first keystroke.</li>
+        <li>Letters turn green as you type them correctly, red if wrong.</li>
+        <li>Finish the sentence to see your <b>WPM</b> (words per minute) and <b>accuracy</b>.</li>
+        <li>WPM is calculated as (characters typed &divide; 5) &divide; minutes elapsed;
+          the standard way of counting a "word" as 5 characters.</li>
+        <li>Accuracy is the percentage of keystrokes that matched the target sentence.</li>
+        <li>Click <b>New sentence</b> any time to reset and try again.</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
